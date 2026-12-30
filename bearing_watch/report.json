@@ -1,0 +1,58 @@
+{
+  "trained_on": 110,
+  "calibrated_on": 40,
+  "bearings": 50,
+  "days": 3123,
+  "error": 7.2,
+  "error_rule": 13.0,
+  "error_guess": 14.1,
+  "error_last_two_weeks": 3.2,
+  "covered": 0.887,
+  "wanted": 0.8,
+  "warned_three_days_before": 50,
+  "never_warned": 0,
+  "median_warning_days": 9.0,
+  "quiet_days": 900,
+  "false_alarms": 0,
+  "defect_right": 50,
+  "defect_wrong": 0,
+  "defect_unknown": 0,
+  "by_days_left": [
+    {
+      "from": 0,
+      "to": 7,
+      "error": 1.4,
+      "rule": 5.3
+    },
+    {
+      "from": 7,
+      "to": 14,
+      "error": 4.3,
+      "rule": 7.8
+    },
+    {
+      "from": 14,
+      "to": 21,
+      "error": 7.3,
+      "rule": 12.7
+    },
+    {
+      "from": 21,
+      "to": 30,
+      "error": 9.6,
+      "rule": 17.1
+    },
+    {
+      "from": 30,
+      "to": 45,
+      "error": 9.1,
+      "rule": 18.5
+    },
+    {
+      "from": 45,
+      "to": 60,
+      "error": 7.4,
+      "rule": 10.0
+    }
+  ]
+}
